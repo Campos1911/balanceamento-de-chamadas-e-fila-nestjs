@@ -1,6 +1,6 @@
 <div align="center">
 
-# ⚡ High-Throughput & Resilient Payment Webhook Processing Engine
+# ⚡ Motor Resiliente de Alta Vazão para Processamento de Webhooks de Pagamento
 
 [![NestJS](https://img.shields.io/badge/NestJS-11.0-E0234E?style=for-the-badge&logo=nestjs&logoColor=white)](https://nestjs.com/)
 [![TypeScript](https://img.shields.io/badge/TypeScript-5.7-3178C6?style=for-the-badge&logo=typescript&logoColor=white)](https://www.typescriptlang.org/)
