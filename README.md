@@ -274,3 +274,9 @@ curl -X POST http://localhost/admin/queues/dlq/replay/dlq_evt_dlq_01
 ## 👤 Autor
 
 Projeto arquitetado e desenvolvido por **Anthoni** como estudo de caso de engenharia de software para sistemas de pagamentos de alta escala.
+
+---
+
+## 📄 Licença
+
+Distribuído sob a licença [MIT](LICENSE).
